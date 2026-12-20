@@ -1,0 +1,5 @@
+.venv-tools/
+preview/
+tools/fonts/
+__pycache__/
+.DS_Store
